@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T17:54:27.742Z",
+  "lastUpdated": "2026-12-08T17:27:29.687Z",
   "codeforces": {
     "rating": 1506,
     "maxRating": 1513,
@@ -7,8 +7,8 @@
     "maxRank": "specialist"
   },
   "codechef": {
-    "rating": null,
-    "maxRating": 1628,
+    "rating": 1631,
+    "maxRating": 1631,
     "stars": "3★"
   }
 }
